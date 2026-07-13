@@ -1,0 +1,23 @@
+{
+  "name": "bridge-slack-agent",
+  "version": "1.0.0",
+  "description": "Bridge — an accessibility agent that makes every Slack workspace inclusive for deaf, blind, dyslexic, and non-native-speaker teammates.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "mcp": "node src/mcp-server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/genai": "^2.11.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@slack/bolt": "^4.2.0",
+    "dotenv": "^16.4.5",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
